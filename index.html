@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#172b32"><title>慢慢靠岸 · 麦冬电台全孕期日历</title><style>
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;color:#f7ebd2;background-color:#172b32;background-image:radial-gradient(ellipse at 15% 18%,#34505755,transparent 44%),repeating-linear-gradient(115deg,#ffffff03 0 1px,transparent 1px 4px);font:15px/1.65 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif}button,input,textarea,select{font:inherit}button,input,select,textarea{touch-action:manipulation}button,select{cursor:pointer}button{color:inherit;background:none;border:none}button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #e98059;outline-offset:4px}button:disabled{opacity:.4;cursor:default}main{width:min(1120px,100%);margin:auto;padding:21px clamp(14px,4vw,49px) max(18px,env(safe-area-inset-bottom))}.mast,.flex,.dialcap,.datum,.stationhead,.lettermeta,.bandnav,.control,.bottom{display:flex;align-items:center;justify-content:space-between;gap:10px}.mast{padding:0 0 14px;border-bottom:1px solid #c6cfbd40}.brand{display:flex;align-items:center;gap:10px;font-weight:650;letter-spacing:.06em}.logo{width:30px;height:29px}.small,.en,.mode,.slot,.series,.meta{font:600 10px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.13em}.mast .small,.intro{color:#becac1}.layout{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.26fr);align-items:center;gap:clamp(20px,4vw,52px);margin:32px 0 27px}.intro{font-size:12px;line-height:1.95}.en{color:#eab38d}.headline{font-family:'Songti SC','STSong',Georgia,serif;font-weight:500;font-size:clamp(48px,6.9vw,87px);letter-spacing:.02em;line-height:1.18;margin:13px 0 14px}.headline i{font-style:normal;color:#f0ab77}.on{display:inline-flex;align-items:center;gap:7px;color:#e9cfad}.on:before{content:'';width:6px;height:6px;border-radius:100%;background:#f4ac6c;box-shadow:0 0 9px #f4ac6c99}.stats{display:flex;align-items:center;gap:17px;margin:20px 0 0}.counter{font:italic clamp(69px,9vw,110px)/.95 Georgia,'Times New Roman',serif;letter-spacing:-.085em;color:#ffcf94;font-variant-numeric:lining-nums}.stats strong,.stats span{display:block}.stats strong{font-size:13px;font-weight:550}.stats span{color:#b4c4bb;font-size:12px;margin-top:3px}
+.radio{position:relative;border:1px solid #ebd6ae;border-radius:25px 25px 19px 19px;padding:16px 16px 13px;color:#333c35;background:linear-gradient(148deg,#e7dbc0,#cfc2a5 65%,#b8a88c);box-shadow:inset 0 2px 0 #fff4d8,inset 0 -4px 0 #9b8a72,0 19px 20px -16px #101915}.stationhead{padding:0 4px 10px}.stationhead b{font:italic 21px Georgia,serif;letter-spacing:-.04em}.stationhead .series{font-size:9px}.display{position:relative;overflow:hidden;border:5px solid #38403a;border-radius:10px 10px 7px 7px;background:#294653;box-shadow:0 1px 0 #fdf0d0}.display svg{display:block;width:100%;height:auto}.display .slot{position:absolute;left:13px;top:10px;color:#f8ebd2;text-shadow:0 1px 3px #192f37;background:#20374083;padding:2px 6px;border-radius:2px;font-size:9px}.dialcap{margin:10px 2px 1px;font-size:10px;font-weight:650;letter-spacing:.03em}.dialcap .meta{font-size:9px;letter-spacing:.1em;color:#504d42}.tuner{position:relative;border-radius:4px;background:#283a3a;padding:0 8px;border:2px solid #6e6e5f;box-shadow:inset 0 2px 3px #172a29}.scale{position:absolute;inset:9px 14px 12px;background:repeating-linear-gradient(to right,#b5b595 0 1px,transparent 1px 2.38%);opacity:.8}.scale:after{content:'';position:absolute;inset:-3px 0 4px;background:repeating-linear-gradient(to right,#e6d6ac 0 1.3px,transparent 1.3px 16.6666%)}input[type=range]{position:relative;display:block;margin:0;width:100%;height:36px;background:none;appearance:none;-webkit-appearance:none;cursor:ew-resize}input[type=range]::-webkit-slider-runnable-track{height:34px;background:transparent}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:8px;height:32px;background:#ffb36d;border-inline:2px solid #b86643;box-shadow:0 0 6px #ffb26f60;border-radius:2px}input[type=range]::-moz-range-thumb{width:5px;height:30px;background:#ffb36d;border:1px solid #c97d4d}.bandnav{margin:4px 2px 7px;font:9px ui-monospace,monospace;letter-spacing:.08em;color:#48483c}.control{padding:2px 3px;justify-content:flex-start;gap:9px}.control button{touch-action:manipulation}.step,.sound{min-height:42px;min-width:42px;padding:3px 11px;border:1px solid #938873;border-radius:7px;background:linear-gradient(#e9dfca,#d0c3a7);box-shadow:0 2px 0 #968770;font-size:13px}.step:active,.sound:active{transform:translateY(1px);box-shadow:none}.sound{display:flex;gap:6px;align-items:center}.grille{margin-left:auto;flex:1;max-width:82px;height:31px;background-image:radial-gradient(#645e52 1.3px,transparent 1.6px);background-size:5px 5px;opacity:.8}.orb{width:42px;height:42px;border-radius:50%;border:2px solid #7b725e;box-shadow:0 2px 3px #665d49aa;background:repeating-conic-gradient(#c5b89b 0 3deg,#e8dcc0 3deg 7deg);position:relative;padding:0;touch-action:none!important;cursor:ew-resize}.orb:before{content:'';position:absolute;inset:4px;border-radius:50%;background:linear-gradient(140deg,#eee2c8,#b8a98b)}.orb:after{content:'';position:absolute;left:calc(50% - 1px);top:6px;height:10px;width:3px;border-radius:3px;background:#9c5034;transform-origin:50% 13px;transform:rotate(var(--angle,-128deg))}.motion{animation:bob 3.8s ease-in-out infinite alternate}.water{animation:water 9s ease-in-out infinite alternate}.wink{animation:wink 4s ease-in-out infinite alternate}.flake{animation:snow 6s linear infinite}@keyframes bob{to{transform:translateY(-2px) rotate(.4deg)}}@keyframes water{to{transform:translateX(5px)}}@keyframes wink{to{opacity:.38}}@keyframes snow{from{transform:translate(0,-14px)}to{transform:translate(-5px,14px)}}
+.program{background:#faf1df;color:#383d36;position:relative;display:grid;grid-template-columns:1fr 2.3fr;gap:26px;border-radius:2px;box-shadow:1px 4px 0 #b6aa90;padding:clamp(24px,4vw,43px);border-top:3px solid #e99a6a;background-image:repeating-linear-gradient(100deg,#63471c04 0 1px,transparent 1px 5px)}.program aside{border-right:1px dashed #a89c89;padding-right:15px}.label{font:600 11px/1.5 ui-monospace,monospace;letter-spacing:.11em;color:#88533d}.numdate{font:italic 42px/1.15 Georgia,serif;margin:9px 0 3px}.weekday{font-size:12px;color:#575e53}.program h2{font:600 clamp(23px,3.2vw,35px)/1.5 'Songti SC','STSong',Georgia,serif;margin:3px 0 9px}.words{font:clamp(17px,2vw,20px)/1.95 'Songti SC','STSong',Georgia,serif;margin:0;text-wrap:pretty}.sign{font-size:12px;color:#766c5c;margin-top:15px}.under{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:27px}.module{border-top:1px solid #adbeb74d;padding-top:14px}.module h3{font:500 19px/1.4 'Songti SC','STSong',Georgia,serif;margin:0}.mini{color:#b3c4bc;font-size:11px}.preset{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 6px}.preset button,.now,.seal,.switch{min-height:39px;border:1px solid #a6b9ac5e;color:#e3dfcc;padding:5px 11px;border-radius:3px;font-size:13px}.preset button.chosen,.seal{background:#f0c598;color:#303830;border-color:#f0c598}.switch{min-width:90px}.now{margin-top:4px}.picker{display:inline-flex;gap:8px;align-items:center;color:#c7d3c8;font-size:12px;margin:5px 0}.picker input{color-scheme:dark;color:#f5e9d2;background:#22383c;border:1px solid #697e76;border-radius:3px;padding:5px 7px}.diag{display:block;margin:5px 0 8px;font-size:12px;color:#bfcbc3}textarea{resize:vertical;width:100%;min-height:68px;border:1px solid #7a89805e;border-radius:3px;background:#20353a;padding:8px 10px;color:#fcf0dd;line-height:1.65}textarea::placeholder{color:#aab9af}.save{color:#c7d0b9;font-size:11px;min-height:20px}.bottom{margin-top:24px;padding-top:13px;border-top:1px solid #adbeb733;color:#b4beb2;font-size:11px}.bottom .small{font-size:9px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.muteMsg{margin:5px 0 0;font-size:12px;color:#503d2a}.muteMsg:empty{display:none}@media(max-width:720px){main{max-width:560px;padding-top:14px}.mast{padding-bottom:10px}.mast .small{font-size:8px}.layout{display:flex;flex-direction:column;align-items:stretch;margin:15px 0 17px;gap:16px}.ident{display:grid;grid-template-columns:1fr auto;align-items:end}.ident .en{grid-column:1/-1}.headline{margin:4px 0;font-size:45px;letter-spacing:0}.headline br{display:none}.intro{grid-column:1/-1;grid-row:3;margin-top:3px;font-size:11px}.stats{grid-column:2;grid-row:2;gap:9px;margin:0 0 2px}.counter{font-size:48px}.stats strong,.stats span{font-size:10px;line-height:1.5}.radio{border-radius:18px;padding:11px}.stationhead{padding-bottom:6px}.stationhead b{font-size:19px}.program{display:block;padding:19px 20px}.program aside{border:none;display:flex;align-items:baseline;gap:8px;padding:0 0 9px;border-bottom:1px dashed #c9baa3;margin-bottom:9px}.numdate{font-size:23px;margin:0}.program aside .label{margin-left:auto;order:3;font-size:9px}.program h2{margin-bottom:4px}.sign{margin-top:9px}.under{grid-template-columns:1fr;gap:18px;margin-top:20px}.stationhead .series{font-size:8px}.bottom{flex-wrap:wrap}.slot{font-size:8px}}@media(max-width:370px){.headline{font-size:36px}.counter{font-size:40px}.stats{gap:6px}.intro{font-size:10px}.step,.sound{padding:4px 7px}.grille{max-width:38px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}} 
+.voyage{margin:22px 0 10px;border:1px solid #82968b78;border-radius:12px;background:#1f363c;padding:14px 17px}.voyage summary{cursor:pointer;font-weight:650}.voyage summary span{font-size:11px;font-weight:400;color:#c0cfc5}.maphead,.legs{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:11px 0}.legs button,.maphead button,.maphead select{border:1px solid #9aab9e88;background:#20383c;border-radius:6px;color:#f3ebda;min-height:40px;padding:5px 10px}.maphead select{font-size:15px}.maphead{justify-content:space-between}.maphead label{font-size:12px}.legs .active{background:#e9c99b;color:#273c3c}.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}.cal .weekdayhead{color:#bdcbbf;font-size:11px}.cal button{position:relative;min-width:0;min-height:43px;border-radius:5px;background:#ffffff08;line-height:1.15;padding:4px 1px;color:#f6eddb}.cal small{display:block;font-size:9px;margin-top:3px;color:#d8c7a9;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.cal button[aria-pressed=true]{background:#f1c99c;color:#283c39}.cal button[aria-pressed=true] small{color:#534435}.cal button.real{box-shadow:inset 0 0 0 1px #d79b6a}.cal button:disabled{opacity:.22}.maphelp{font-size:11px;color:#c0cec4;margin:4px 0 0}@media(max-width:520px){.voyage{padding:12px}.cal{gap:3px}.legs button{padding:4px 8px;font-size:12px}} </style></head><body><main><header class="mast"><div class="brand"><svg class="logo" viewBox="0 0 32 32" fill="none" stroke="#f4bd88" stroke-width="1.6" aria-hidden="true"><path d="M1 20q6-4 11 0t11 0 8-1M2 25q5-4 10 0t11 0 7-1M9 15h15l-3 4h-9zM16 4v10h-7z"/></svg>麦冬的家庭电台</div><span class="small">FULL VOYAGE ◦ 40 WEEKS</span></header>
+<section class="layout"><div class="ident"><div class="en on" id="live">今日播送</div><h1 class="headline">慢慢<br><i>靠岸</i></h1><div class="intro">冬冬，这头是家，那头是你。<br class="wide">每天开一会儿收音机，等一艘小船。</div><div class="stats"><b id="num" class="counter">—</b><div><strong id="remain">天后是预产期</strong><span id="weeks"></span></div></div></div>
+<article class="radio" aria-label="靠岸收音机"><div class="stationhead"><b>Radio Maidong</b><span class="series">HARBOUR RECEIVER &nbsp; / &nbsp; MD–01</span></div><div class="display"><svg id="view" viewBox="0 0 600 294" role="img" aria-label="小船驶向灯塔的原创海湾插画"><defs><linearGradient id="sky" x2=".14" y2="1"><stop id="c1" stop-color="#173951"/><stop id="c2" offset="1" stop-color="#db9d83"/></linearGradient><linearGradient id="sea" x2=".2" y2="1"><stop id="c3" stop-color="#70948a"/><stop id="c4" offset="1" stop-color="#294858"/></linearGradient><pattern id="engrave" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(26)"><path d="M0 0v5" stroke="#ffe7be" opacity=".23"/></pattern><pattern id="dot" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#fff0c5" opacity=".31"/></pattern><g id="fir"><path d="m0-45-11 17 6-2-14 19 8-2-19 20q26 10 52 0L7-13l7 2L3-30l6 3Z" fill="#244f48" stroke="#cccfaa" stroke-width="1.6"/><path d="m-12-10 12-4m-21 18 14-3m5-31 6 1" stroke="#eddda8" fill="none"/><path d="M-2 7h5v7h-5z" fill="#7e6143"/></g><g id="lan"><path d="M0-24v9" stroke="#e4bb7c"/><ellipse cy="0" rx="12" ry="14" fill="#d95037" stroke="#fdcb83"/><ellipse rx="6" ry="14" fill="none" stroke="#efa163"/><path d="M-6-14H6m-12 27H6m-6 2v8" stroke="#ffd091" stroke-width="2.8"/></g><g id="spark"><path d="M0-5 1.3-1.1 5 0 1.2 1.2 0 5-1.1 1.1-5 0-1.1-1.1Z" fill="#ffe2a5"/></g></defs><g id="art"></g></svg><span class="slot" id="slot"></span></div>
+<div class="dialcap"><label for="slider">日期调谐</label><span class="meta" id="pos">001 / 281</span></div><div class="tuner"><div class="scale"></div><input type="range" min="0" max="280" step="1" value="0" id="slider" aria-label="调谐日期：左右拖动换一天"></div><div class="bandnav"><span>MAY 13</span><span>SEP 30</span><span>FEB 17</span></div><div class="control"><button class="step" id="prev" aria-label="前一天">◀</button><button class="step" id="next" aria-label="后一天">▶</button><button class="sound" id="sound" aria-pressed="false">♫ 本期台歌</button><div class="grille" aria-hidden="true"></div><button class="orb" id="knob" title="左右拖动换日，点按切到后一天" aria-label="调谐旋钮：左右拖动换日，点按切到后一天"></button></div><p class="muteMsg" id="audioMsg" role="status"></p></article></section>
+<section class="program" aria-label="当日播音稿"><aside><div class="label">AIR DATE</div><div class="numdate" id="md"></div><span class="weekday" id="dow"></span></aside><div><div class="label" id="edition"></div><h2 id="storytitle"></h2><p class="words" id="words"></p><div class="sign">—— 给冬冬，来自岸上的我们</div></div></section>
+<details class="voyage" id="map"><summary>全孕期航程日历 &nbsp;<span>孕 0 周 → 40 周 · 展开选日</span></summary><div class="legs" id="legs"></div><div class="maphead"><button id="backM" aria-label="上个月">←</button><label>月份 <select id="month"></select></label><label>孕周 <select id="week"></select></label><button id="fwdM" aria-label="下个月">→</button></div><div id="grid" class="cal" aria-label="月历"></div><p id="mapHelp" class="maphelp"></p></details><section class="under"><div class="module"><div class="datum"><h3>预设频道</h3><span class="mini">选一个日子试听风景</span></div><div class="preset" id="presets"></div><div class="flex" style="flex-wrap:wrap;justify-content:flex-start"><label class="picker">选日期 <input type="date" id="date" min="2026-05-13" max="2027-02-17"></label><button class="now" id="today">回到今天</button></div></div><div class="module"><div class="datum"><h3><label for="note">听众来信</label></h3><span class="mini" id="letterDate"></span></div><label for="note" class="diag">今天的你，想给小船捎句话吗？</label><textarea id="note" maxlength="1600" placeholder="冬冬，刚才有件小事，我想等你长大了讲给你听……"></textarea><div class="save" id="save" role="status">来信只留在当前浏览器。</div></div></section><footer class="bottom"><span>孕程从预产期回推 280 天，不代表受孕日或实际出生日期。按北京时间换页。</span><span class="small">MAIDONG ◦ HOME FREQUENCY</span></footer></main><script>
+'use strict';
+const MS=86400000,first=Date.UTC(2026,4,13),end=Date.UTC(2027,1,17),clamp=(n,a,b)=>Math.min(b,Math.max(a,n)),dt=i=>new Date(first+i*MS).toISOString().slice(0,10),idx=s=>Math.round((Date.parse(s+'T00:00:00Z')-first)/MS),todayIdx=()=>idx(new Date(Date.now()+8*3600000).toISOString().slice(0,10)),$=id=>document.getElementById(id);
+// 一日一则，按完整航程的 281 个日期顺序播送。节日另有专稿。
+const programs=`起点|把五月十三日折一个小角。这是从预产期往回数的第一页，不是我们已经知道了什么。好多故事，都是后来才认出开头的。
+铅笔线|先用铅笔画海岸。要是画得弯一点，就当是多出一个可以停船的小海湾。
+窗沿|窗沿上刚好搁得下一盆草。阳光不偏不倚地照着它，也照着书桌上还没写字的纸。
+信箱|楼下的信箱轻轻一推就会响。它还不知道，往后会有那么多写给同一个小朋友的话。
+铅笔屑|削铅笔时落下一圈薄薄的木花。把它放在纸边，第一页就有了自己的小船。
+白帆|一张没写过的纸，对折就是一面帆。不急着替它选方向，风还在路上呢。
+星期二的逗号|第一周的最后一格，想画的不是句号。一枚小逗号就够，翻过去，还有好多页。
+透气|窗扇开了一指宽，窗帘鼓起又落下。原来屋子也有这样安安静静的呼吸。
+第一阵雨|雨点打在遮棚上，近的一声重，远的一声轻。闭上眼睛，整条街就成了一面鼓。
+半开的伞|门口有一把半开的伞，伞尖还滴着水。它的工作已经结束了，我们让它在这里歇一会儿。
+鞋带|进门前弯腰系鞋带，突然闻到青草味。冬冬，将来你为了看一只蚂蚁慢下来，我们也陪你慢下来。
+小方格|给日历画上小方格，才发现一格正好装一个字。今天这格，想把它留给“家”。
+水珠竞走|玻璃上两颗水珠赛跑，小的追上大的，最后变成一颗。我们谁也没赢，倒看得很高兴。
+傍晚好|傍晚比昨天多亮了一小会儿。窗外那条常走的路，尽头还剩一线橘红，够把一句晚安送出去。
+机翼|从草稿纸上撕下一角，折飞机总有一边不够平。没关系，也许它正想拐个弯。
+投递员|一架纸飞机从沙发飞到餐桌，只用了半秒。寄给未来的信大概飞得慢些，得让它多飞几个月。
+邮戳|把杯底在纸上轻轻一放，留了个不圆的水印。等它干掉，这便是我们电台最早的一枚邮戳。
+可退件|飞机落到了椅子底下。捡起来重投一次，家里的邮局永远允许再试一次。
+特别收件人|收件人暂时空着。等我们知道怎么叫你，再把这张纸摊开，一笔一画地补上。
+航线|如果以后你把飞机扔向脚边，我们绝不规定它只能往天上飞。脚边也有值得投递的地方。
+邮局打烊|把剩下的纸收进抽屉。明天一拉开，这家只给家里人送信的邮局又能开张了。
+开水声|今天想录的第一种声音是水壶的咕嘟声。录音还没开始，厨房已经热热闹闹唱完半首了。
+锅盖|掀起锅盖的一刹那，眼镜蒙了雾。我们笑着把饭盛好：有时候，看不清楚也知道家在哪里。
+洗米|指尖轻轻绕一圈，米粒在盆底沙沙地滚。冬冬，这是我们给厨房找到的第二件乐器。
+筷子筒|筷子放下去，长短不同，碰出的声音也不同。以后你来当指挥，我们只管照你的拍子敲。
+围裙带|围裙的带子每次都打成不同的结。今天这一个像只蝴蝶，做饭的人也就跟着神气起来。
+片尾曲|厨房水龙头最后一滴水落下去，叮的一声。今天这一餐，居然连片尾曲都有了。
+留声|舍不得忘记的不是菜谱，是饭煮好时有人隔着门说的那声：来啦，趁热吃。
+倒半杯|杯子只装半杯水，走起路来，水面会偷偷晃出小波浪。把它叫作海，大约也不算夸张。
+杯把|杯把刚好让两根手指穿过去。将来给你的小杯子，要选你自己愿意拿的那一只。
+茶渍|白杯底有一圈洗不掉的茶色。老东西用久了总爱留下签名，这就是它的笔迹。
+碰杯|两杯温水碰在一起，也可以郑重其事地庆祝。今天没有大事，就为一顿安稳的晚饭吧。
+影子里的杯|夕阳把杯子的影子拉得很长。把勺子竖进去，桌上的影子就有了一根桅杆。
+洗净|洗过的玻璃杯倒扣着，慢慢漏出最后一点水。我们喜欢这样的小等待，因为它一点也不着急。
+明天再添|空杯放回原处，明天还能盛新东西。我们希望家里的每一天，也留得下这么一点空地方。
+挑叶子|有的叶子像尖头快艇，有的像胖胖的小渡船。给你选哪一艘？想了半天，觉得还是你来选才好。
+水线|河边石头上留着一道浅色的线，是水来过的地方。原来水也会偷偷画身高。
+草绳|一小段棉线缠成手链，怎么看都像不标准的圆。可它刚刚好绕过手腕，我们就不改它了。
+船名|给叶子船取名字取了很久。风一来，船先出发了。好吧，这艘就叫“等不及”。
+凉荫|树荫把路面分成两半，一半金，一半绿。以后推你散步，我们可能一路都走得弯弯曲曲。
+桥洞|水声一过桥洞就变得特别响。想象你将来在那里喊一声你好，河岸会把你好还给你。
+看不见以后|叶子绕过拐角不见了。看不见的那一段，也一定还有它自己的故事，不用每一段都追着看。
+开摊|要是晚霞可以装袋，今晚这一小块杏子色，想带回家放在你那页日历的左上角。
+招牌|小铺的招牌就挂在云底下，不用写字。抬头看的人，都是偶然路过的客人。
+调色盘|天边多了点淡紫色，谁也说不清什么时候添的。我们练习不问答案，也好好看一会儿。
+试吃|刚切开的番茄有一瓣特别红。端到窗边对照一下，晚霞竟然输了半分。
+晚来客|晚到的人只看见最后一抹光。也不算迟，最后一抹和第一抹，都各有各的漂亮。
+不收钱|小铺今天不收钱，只收一句你喜欢哪种颜色。冬冬，要是你选了灰色，我们也愿意听你讲讲。
+收摊|楼顶的光一点点收走。小铺关门了，灯下的饭桌把那一点暖色接了过去。
+冰格|冰格倒过来轻轻扭一扭，冰块就一颗颗跳进碗里。像是谁把方方正正的夏天发了下来。
+蒲扇|蒲扇摆得越慢，风越像一句拉长的话。冬冬，如果夏天会说晚安，大概就是这个调子。
+汽水泡|杯壁上有颗小气泡，迟迟不动。我们不敲杯子了，它要待到什么时候，就待到什么时候。
+晒衣夹|一排木夹子整整齐齐夹住了衣角。看久了又像码头上的水手，正用力拉住一面帆。
+小卖部|路过小卖部才发现，门口那块阴凉地没有标价。以后我们可以一起站在那里，等风来。
+西瓜籽|一小块西瓜籽排在白盘子边，像地图上几个黑色的岛。最小那个岛，名字留给你取。
+夏夜广播|今晚的节目不用主持。风扇转一圈，远处一声车铃，再转一圈，屋里就慢慢安静了。
+卷帘门|早点铺拉开卷帘门，一天像被谁轻轻往上掀开。比起闹钟，我们更喜欢这样的开场。
+自行车铃|叮铃一响，路边一只鸟飞上了树。声音居然也能替小鸟画一条上升的线。
+铲子|铁铲在锅边碰了两下，自有一种利落。你以后若想知道早饭在哪儿，顺着这声音找就行。
+报站|公交车报出站名时，站牌下的人往前挪了一步。这么多人里，总有人正要回家。
+软底鞋|一双软底鞋走过楼道，脚步轻得像在纸上走。等你睡着时，我们要向它学学。
+关门声|街角的小店打烊了，老板还在门口聊了几句。门可以先关，舍不得说完的话可以慢慢说。
+夜班录音|如果把白天这条街的声音都关小一点，就剩下远远近近的晚归。我们把最轻的那一声留给你。
+第一件藏品|掌心放不下大东西，却正好放一颗圆石子。今天的博物馆开门，只展出这一件。
+玻璃珠|一颗玻璃珠放在桌上，窗户就倒着住了进去。冬冬，原来一间屋子也可以这么小。
+圆钮扣|一颗掉下来的纽扣有四个眼。它还没找到要回去的衣服，我们先借它当一天的小窗。
+小纸片|书页里掉出一张旧票。我们留的不是那趟车，是上车时旁边恰好站着谁。
+贝壳|把贝壳搁在耳边，听见的也许只是屋里的声音。但说是海寄来的留言，也挺好听的。
+借展|手心里的东西轮流借给对方看。交换时手指碰碰手指，博物馆突然就有了最暖的一处展厅。
+闭馆以后|石子放回小盒，玻璃珠也收好。给它们留一个位置，等你长大带来自己的第一件藏品。
+点|一笔一点落在信纸上，就像雨刚开始下。这一次不赶着写完，让它先落稳。
+横|横线画歪了，下半边有点沉。看成海平面就顺眼多了，海也不总是那么平。
+撇|一笔朝左边轻轻出去，很像燕子的尾巴。写字的人停下来，偷偷给它画了另一半。
+捺|写下最后一笔时，纸面安安静静。你还不知道有人为了一个名字，练了那么多次握笔。
+空格|字和字之间留一点点地方，读起来果然不一样。家里人与人之间，也要有这么舒服的一点空隙。
+橡皮|橡皮擦掉一笔，纸面还有淡淡的痕。这没什么不好，它会告诉你：我们也常常写错再改。
+落款|一封没寄出的信，落款想了很久。最后不写大人的名字，只写：家里这两位。
+洼地|雨停了，路面有一小块天。走路的人纷纷绕开，我们倒想为这面临时的镜子站一站。
+导航|今天不看地图，靠面包香认方向，靠树影确认路口。这是一份只有慢慢走才读得懂的导航。
+柏油路|刚下过雨的路特别黑，叶子的绿也就更亮。冬冬，画画时要是没绿色，我们可以试试先换背景。
+屋檐|屋檐雨滴落到同一处，一颗接一颗。算不算排队最整齐的一群小朋友呢？
+小绕行|前面路上有水，就从另一条巷子走。多走两分钟，却遇到一只趴在门口睡觉的猫。
+归途|回家路上最后一个路口不用指路。脚早就认得，因为知道有人会来开门。
+晾干地图|雨地图没有办法收藏，太阳会把它晒干。那就收藏这句话：今天我们在路面上，看见了一整片天。
+隔壁的琴|隔壁练琴，有两个音总接不上。听到第三遍，我们也跟着默默等那一个音，像等熟人来敲门。
+熟悉的喵|楼下的猫不认识我们，我们却知道它爱坐哪块台阶。以后路过，远远给你指一指就好。
+楼梯灯|有人经过，楼梯灯就一盏一盏地亮下去。像家这座小灯塔，派出几盏灯接人。
+陌生的招呼|电梯门快合上，又有人轻轻按住。那声谢谢很小，带回家以后却还觉得暖。
+晾衣香|走过院子，忽然闻到晒过的床单味。看不见是谁家的，却知道，这里有人认真过日子。
+门牌|楼道里每一扇门都不一样。等你记住自家门牌以前，先认门口那块常常歪着的地垫就行。
+来日见面|现在还不必忙着介绍所有人。世界很大，以后牵着你的手，一个个说你好。
+装进行李的风|如果要给夏天打包，我们先放一把扇子进去。风装不住，扇子却能记得它怎么来。
+口袋里的票|夏天最薄的纪念品，是口袋里折过两折的车票。展开来，一道折痕就是一次出发。
+遮阳帽|帽檐把阳光挡成一个半圆。以后如果你躲在里面偷偷看人，我们就装作没瞧见。
+竹席印|在凉席上坐久了，手臂印出细细的纹路。像夏天偷偷给人盖的邮戳，过一会儿又会消失。
+一瓣桃|桃子切开，核边的果肉颜色最深。那一口要是特别甜，我们就给下次买桃的人留个记号。
+傍晚的口袋|晚风把衣服的口袋吹开。没装东西的地方，今天难得一路都装着风。
+行李扣|合上箱子才想起，有样东西不用带走。每天推开窗的习惯，到了下一个季节还可以接着用。
+拉开布幕|窗帘拉到一半，沙发前忽然像有了舞台。我们宣布：今天的戏院，两张椅子也开演。
+影子小狗|两只手拼起来，本来想变小狗，最后像只兔子。既然兔子已经来了，就给它改一出戏。
+临时配音|嘴里学海鸥却学成了鸭子，我们笑得演不下去。以后遇到这只会游泳的海鸥，希望你也喜欢。
+中场|演到一半要去关火，剧情就停在最紧张的地方。家庭戏院的中场时间，常常由厨房决定。
+前排座|给未来的你留一张前排座。不必买票，不必安静坐好，觉得好笑就伸手拍两下。
+返场|手影兔又上场一次。这次它耳朵长短正好，刚巧墙上有个月亮，让它也有了家乡。
+谢幕|窗帘完全拉上，戏院就变回客厅。可从今天起，我们知道墙上藏着一只随时能叫醒的兔子。
+翻面|新的一周把唱片翻个面。上半面是蝉声，这半面是什么先不揭晓，听见哪种就收哪种。
+稻穗|看一张有稻田的明信片，隔着纸似乎也能看见风走过去。一行倒向另一行，像有人在梳头。
+田埂|两块田之间留一条窄路，刚好够一个人慢慢走。要是我们三个人去，就排成最短的一支队伍。
+节拍|把手指敲在桌上，学稻穗在风里的节拍。怎么敲都不够像，那就算我们家的改编版。
+一粒米|碗边有一粒米，像一颗睡着的小月亮。以后你问饭从哪里来，这就是故事的第一句。
+新唱针|唱片上极轻的一道沙声，也许并不是坏了。我们喜欢音乐里留一点日常，就像信纸上留一处折痕。
+晚风停播|傍晚风停，想象中的稻田也安静下来。冬冬，今天没有片尾广告，只有一声踏踏实实的晚安。
+站一站|人行道上的红灯在倒数。多出来的半分钟，刚好可以看一只麻雀在电线上挪了三步。
+过街|绿灯亮起来，我们想起以后的手心里还会有一只小手。脚步就自然放慢一点，今天先排练。
+路边的线|路边的白线有一处补过的痕迹。日子也会这样，磨旧了补一下，照样指得清回家的路。
+小推车|看一辆空推车停在树下，车轮沾了一片落叶。像刚出门就得到一张沿途通行证。
+修鞋摊|修鞋师傅把一只旧鞋放回客人手里。那双鞋又能往前走了，这大概也是很好的告别方式。
+小摊的灯|天刚暗，水果摊先亮了。苹果和梨各自守着颜色，不用比赛谁更好看。
+安全岛|路中间有块小小的安全岛。我们喜欢这个名字：走一半也可以先歇歇，不用一口气到岸。
+圆盘|一只白盘子摆在深色桌布上，怎么看都像月亮。给它放一粒葡萄，月亮就有了自己的卫星。
+半圆|把一块饼分成两半，谁的那半都不完美。我们换着比划了一下，合起来又是圆的。
+手电筒|手电照到天花板，也会有一个小月亮。要是有一晚外头多云，家里可以临时借出一个。
+水里的圆|清水摇晃时，杯口的圆就碎了。等一会儿，它自己慢慢回来。这件小事值得我们看完。
+饼边|烙饼总有一圈比较脆，大人各有各的偏好。以后你爱吃中间还是边，我们早晚会一清二楚。
+分一口|想起好吃的东西，总说以后要带你尝。有那么多以后，今天先认真尝一口，好把味道记住。
+看月指南|看月亮不需要仰头很久。有个愿意在窗前和你站一会儿的人，抬眼看一眼就已经够了。
+晴转香|今日餐桌一带，预计有热汤香气经过。开饭之前，碗筷会出现短暂而热烈的碰撞声。
+局部有云|洗脸盆上方局部有云，是热水升起来的。镜子里的人暂时模糊，笑一下还能看清。
+枕头微风|枕头拍松两下，空气跑进去。播音员宣布，枕头山附近的云，今天比昨天柔软。
+阳台阵雨|浇花时水洒出盆沿，阳台有了两秒钟的阵雨。只有一片叶子被淋到，看来它并不介意。
+信号中断|今天忘了想天气词，电台允许自己卡壳。冬冬，以后你一下子答不上问题，也不用急着说点什么填满空白。
+晚间回暖|回家的人把门打开，说了一句我回来啦。室温表没有动，屋里却好像一下暖了半度。
+明日待定|明天是晴是雨，我们不抢着猜。和夏天告别、和秋天见面，都是走到那一天才最好玩的事。
+第一格|拿一片颜色刚变浅的叶子，当作秋天尺上的第一格。季节不按厘米走，它按颜色来。
+桂花的距离|桂花还没看见，香味先到了。原来有些东西，得用鼻子才能量出离我们多近。
+长夜一点点|晚饭时把灯打开，比想象中早了一点。把这件事画在尺上，就是夜长了一小格。
+衬衣袖子|把袖口卷上去，又在傍晚放下来。哪天想不起来卷了，秋天就真的往前走了一段。
+树下的光斑|树下有许多跳动的小光斑，没法一个个数清。以后你问有多少，我们可以诚实答：好多，好多。
+伸手量量|伸出两手想比一比海有多宽，比到最后变成一个拥抱。这倒是我们最擅长的一种测量。
+收起尺子|今天不量长短，也不看进度。和你有关的日子，不用每一格都留下一个成绩。
+信封背面|寄信人只画了一盏小灯，收件人只画了一艘小船。这样的信如果寄到电台，我们一定认得。
+邮票齿孔|邮票边缘的小齿让撕下它变得轻松。生活里有些细小的设计，平时不说话，却很体贴。
+邮路|信坐哪一班车来，我们不知道。它到达时身上带着一道折痕，像把很长的路轻轻叠起来了。
+折信|试了三次，终于把信纸折成正好的宽度。信里没说多要紧的事，折它的人倒是很认真。
+回信第一句|写回信总爱用“收到啦”开头。这三个字没什么华丽的，却能让另一头的人踏踏实实放下心。
+慢邮|如果有些话不知道怎样讲，就先放在信封里。给别人的温柔，晚一天抵达也还是温柔。
+不封口的信|留一封信不封口，以后还能往里添。今天想添上的是：冬冬，如果你也有话，我们一直留着座位听。
+门口风铃|书店门口的风铃一响，书架间的人没有抬头。原来安静并不是一点声音都没有。
+纸页的味道|新书打开，脸边有一股淡淡的纸香。想给你买的第一本书，并不一定要厚得像个大人。
+书架下层|蹲下来挑书，才看到书架底层的图画。这儿离小朋友的眼睛刚刚好，是大人错过的黄金位置。
+找错页|一不留神翻到故事中间，遇见一条不知道从哪里来的鲸鱼。我们决定从头读起，好好认识它。
+书店的猫|想象书店有只猫，最爱趴在畅销书上。读者想看哪一本，得先问问店长今天愿不愿意挪挪。
+夹一片秋天|用干净的落叶当书签，合上书，一整页都藏着秋天。以后重读时先看见季节，再遇见故事。
+打烊广播|这家小书店每天关门前，允许再读最后一页。如果刚好读到喜欢的地方，那就明天再来。
+杯口听海|把空杯轻轻靠在耳边，厨房的声音拐了个弯。冬冬，今天的海，不用出门就听得到。
+合上眼睛|闭上眼，分辨远的车声和近的脚步声。听着听着，房间忽然比睁着眼睛时大了一圈。
+水龙头的湾|水从手背绕过去，最后落进盆里。只要手稍微换个方向，我们就给小河改了一次道。
+旧外套|抖开厚外套时布料哗的一声。那不像拍岸的大浪，更像一层很低很近的潮水。
+煎锅的小雨|葱花落进油锅里，噼啪两声。收音机若能收听厨房，这一栏应该叫午饭时分的潮汐表。
+静海|有时候海面想象起来一点浪都没有。那就让节目也停顿片刻，陪你安安静静待在这一页。
+你来命名|我们能给声音取很多名字，可你也许一个都不同意。太好了，电台正好缺一位有主意的小编辑。
+开门量衣|风从衣领钻进来，裁缝铺今天开张。第一件要改的衣服，是把敞开的扣子好好扣上一颗。
+线轴|线在轴上绕了很多圈，拉开却是一根长长的红线。家里许多小日子，大概也是这样连在一起。
+针脚|布面翻过来，针脚有长有短。好看的一面之外，也该准许我们留下努力过的那一面。
+口袋布|替一只旧口袋补个小口。以后掉进去的糖纸不必再穿过外套，一路旅行到鞋尖了。
+袖口绒|旧毛衣起了小绒球，摸起来倒比新的柔软。想留给你的，不一定样样崭新，也可以是用惯了的温暖。
+布头|两小块完全不同花色的布，放在一起竟然很合拍。谁说一条小船的帆只能用同一种颜色呢？
+收线|结打在看不见的地方，衣服便又能穿很久。谢谢那些不必被看见、却把家轻轻缝在一起的手。
+第一个访客|一只麻雀落到窗台，端端正正像来办事。它没预约，我们也高高兴兴给它让出一个位置。
+鸟的签名|窗台上的两个小脚印，没有留下名字。猜不出也很好，今天就替这位客人写个“到此一游”。
+偏过头|那只鸟把头偏向一边看我们，我们也把头偏向一边。两边语言不通，姿势倒是学得很快。
+起飞前|鸟要飞之前，并不会提前打招呼。我们索性不忙着找相机，把这一秒好好看完。
+电线谱|电线上落着几只鸟，有高有低。要是把它们唱成谱子，哪一只先飞，哪一个音就休息。
+空窗台|今天没有访客。空窗台同样可以开张，给风，也给一片落错地方的叶子。
+看客|也许鸟才是看客，每天路过，看屋里两个人笨拙地练习怎样迎接一个小朋友。想来也是部好剧。
+试灯座|翻过台灯，找到那个平时没人留意的小开关。今天的事很简单：把一件以后用得上的东西先认清。
+灯罩|灯罩上有一道浅浅的纹路，灯一亮就格外清楚。我们不把它遮住，这盏灯有自己的模样。
+照进角落|把灯挪动一点，原来够不到的墙角也亮了。被照见的小地方，和最显眼的地方一样重要。
+不太亮|亮度拧到中间，觉得刚好。不是什么都越多越好，尤其是夜里一双困困的眼睛需要的光。
+手掌挡风|想象岸上风大，便用手掌护住灯。冬冬，往后你要自己看世界，那只手也可以只替你挡一挡风。
+留给晚归的人|晚饭都收好还留着灯，不是要催谁回家。恰恰相反，是想说你不用慌，慢慢走就好。
+熄了再开|开关轻轻按下，光灭了，再按，光回来。这样普通的事，以后很可能是你最爱重复的一场魔术。
+落叶回执|写给树的一封信没有投递口。捡到第一片完整的黄叶时，我们决定当作它递来的一张回执。
+热汤回执|一碗汤见了底，碗边还冒一点白气。做饭的人一看就懂了，有些谢谢不用太大声。
+织物回执|披肩盖在膝上，热乎乎的重量慢慢落下来。那是布料给秋天的一小句答复：收到，人在家里。
+脚步回执|门外那串熟悉的脚步，比钥匙更早抵达。我们家最准确的到站提示，一直藏在楼道里。
+笑声回执|说了一个不大好笑的笑话，还是有人笑了。冬冬，家有时候就是这样一个愿意接话的地方。
+白纸回执|今天什么特别的事也没发生。那就在空白处签个“平常”，平常的一天也值得好好收着。
+灯塔回执|小船还在海上，灯塔当然收不到船票。它就每晚把灯打开，用自己会的方式说：我看着呢。
+换季|把夏天的衣服收起来，手心摸到一张忘了拿出的纸。季节换班时，总会留下一件小小的交接物。
+深一点的蓝|傍晚的海比夏天深了一点。我们给画里的帆留一块暖色，冬冬的小船从远处也好认。
+试麦|把话筒上的灰轻轻拂掉，试着念你的名字。声音没变，可听的人不由自主地笑了。
+节目单|冬天的节目单很长，有树、有袜子、有节日，也有热饭端上桌那一刻，普普通通的一声“来吃”。
+棉布帆|假如小船也要换季，我们愿意给它换一面棉布帆。不见得开得更快，只是看着心里暖一点。
+接班人|早班的光把天空交给晚班的月亮，它们重叠了一小会儿。原来换班时，也可以不急着说再见。
+请继续收听|冬冬，前二十八周的风，我们已经一页一页收好。明天换到靠岸这段航程，还是这盏灯，还是我们。
+冬季试音|冬冬，听得见吗？这里是家。船开进冬季的频道，话筒还是有一点沙沙声。老听众应该认得：是我们。
+名字的分量|把“冬冬”写在纸上，笔尖走了几步就到了。念出声来却慢得多，总想在最后一个字上多停一会儿。
+小小的衣架|衣架比我们的手掌大不了多少。挂到阳台上，风一吹，它倒像个神气的小指挥。
+留白|相册第一页是空的。不是忘了放照片，是这一个位置，谁也不想替你占。
+路过面包店|门一开，整条街都闻到黄油香。以后推着你经过这里，我们怕是每次都要绕慢一点。
+晚安试播|第一次练习讲睡前故事，狐狸还没走出森林，讲故事的人先打了个哈欠。幸好你还没有点播加场。
+十二月的信封|把十二月写在信封上，突然想在收件人旁边画一只小耳朵。你就当是寄给你的第一枚邮票吧。
+两颗纽扣|小衣服上的纽扣只有两颗。一颗扣好，一颗解开，我们已经在悄悄练习笨手笨脚地当大人。
+早班车|早班车的玻璃起了雾。手指在上面画了一条船，还没来得及画完，太阳就替我们擦亮了天。
+给你认路|往家拐的那个路口有棵树。等你大一点，我们教你认它；再大一点，说不定是你领我们回家。
+枕边的位置|床头的书往旁边挪了挪。以后那里也许放一块小方巾，也许什么都不放，只放一只困得发软的手。
+一枚橘子|剥开橘子，房间一下子有了颜色。这样的小事也想讲给你听，冬冬，我们的节目大概永远不会缺题目。
+窗上的小船|用手指在窗雾上画了个三角帆。要是你问海在哪里，我就指给你看：在那一小块还没擦干的玻璃里。
+一盏低低的灯|把灯试着拧暗了些。原来一个屋子可以有两种夜晚，一种让人读书，另一种刚好够看清怀里的脸。
+长短不一|试着把小袜子并排摆好，有一只总往旁边倒。就让它歪着吧，也不是所有东西都非要整整齐齐。
+第一排听众|以后你用勺子敲碗，如果碰巧敲出一小段曲子，饭桌边一定有人做你的第一排听众。
+轻一点|轻轻关门这件事，原来也要练习。手握住门把不松开，等锁舌归位，屋子就只剩一声小小的嗒。
+留给你的书脊|书架最下面那一层，手伸过去正好摸到。以后那里的书，不按高矮排，按你喜欢的排。
+暖手|天一冷，两只手就爱躲进同一个口袋。以后再添你的一只小手，大概就得换件口袋大些的外套。
+今日无大事|今天没什么非记不可的事。只是吃饭时聊到你，大家笑了一下。我想，那就记这一件吧。
+鸟的名字|窗外飞过一只叫不上名字的鸟。等你学说话时，我们可以先一起叫它“啾”，不必什么都答得出来。
+多一双筷子|数碗筷的时候想起，你还要过好久才用得着筷子。可想象你夹起第一块土豆，已经让人很开心。
+口袋收藏家|以后要是你递来一块灰扑扑的小石头，我们会先问：它哪里最好看？说不定你比我们更会看世界。
+等水开|水烧到一半，壶里会发出很轻的嗡嗡声。家里的声音很多，等你来了，再把你的那一声添进去。
+靠窗的位置|坐车时看见夕阳，就想把你抱高一点。想完才发现，自己已经给一个还没开始的旅途选好了靠窗座。
+纸上的尺子|用手比了比那件小外套的袖长，笑了。尺子能量出几厘米，却量不出我们究竟有多想抱抱你。
+冬日慢镜头|热气飘过窗玻璃，街对面的树就软软地模糊了一下。如果你在，我们要一起看它怎么又慢慢回来。
+小被子的角|一块被角叠得太齐了，伸手又把它揉松一点。要给你留的不是展柜，是一个可以放心打滚的地方。
+彩纸边角|剪星星剩下的小纸片也很好看。把它们装进信封，明年你伸手一撒，客厅就会有一场自己的雪。
+平安夜的灯|今夜试着把窗边的灯留久一点。
+圣诞小船|甲板上多了一棵小小的树。
+第二天的丝带|礼物拆完，丝带还在。把它系在玩具熊的脖子上，看，昨天的节日今天也没有浪费。
+枕头电台|把声音压低，再压低一点。等你困的时候，我们的好故事也可以只讲半句，剩下的明晚接着讲。
+捡到的叶子|两片叶子颜色很像，翻过来，叶脉却完全不一样。以后你收集的宝贝，就算长得一样，我们也分开看。
+月亮值班|月亮好好挂在那儿，并不知道有人在窗边看它。今晚的你也不用做什么，已经有人惦记着了。
+年末小事|想把这一年装进一个盒子，票根太多，相片太厚。最后写了一张纸条：这一年，我们知道你要来了。
+跨年留声|新旧两年的分界是一声钟响。
+新年的名字|新年的日历摊开，二月在第二张。
+走廊尽头|半夜去倒水，才知道走廊尽头有一小块月光。以后抱着你走到那儿，就有了一处夜游的小景点。
+哪种蓝|海有许多种蓝，天也是。以后你把海画成橘色，我们想先听听，那天的太阳是不是住进海里去了。
+洗好的小碗|有只小碗放在架上，还没装过饭。候场的演员差不多也是这样，安静，认真，还有一点点神气。
+暖黄的圆|夜里看窗，对面一盏盏灯都像小小的句号。只有自家这盏，越看越像个冒号：后面的故事等你接。
+手指剧场|两根手指在桌面上一前一后走，碰到杯子就绕开。等你坐在对面，它们就有了最想逗笑的观众。
+没有歌词|哼了一支没有歌词的曲子。冬冬，要是你喜欢，它以后就叫摇篮曲；要是不喜欢，我们再编一支。
+早饭的形状|煎蛋没摊圆，边上翘起一角，像只耳朵。我们决定不修它了：今天的早饭，应该很会听故事。
+小手套|手套并排放着，像两只还没睡醒的小鸟。将来你的手一伸进去，它们就会扑棱扑棱地活起来。
+转角那家店|街角的小店今天开着门，门口风铃响了一声。以后你听见它，就知道再往前几步，家快到了。
+椅子的高度|蹲下来从很低的地方看客厅，才发现桌底像个山洞。等你带我们探险，我们愿意重新认识这间屋子。
+不怕空拍|一首歌里有一拍是安静的，听上去反而很舒服。今天就给自己放这样一拍，不把日子排得太满。
+晨光的路线|早上的光先照到杯沿，再慢慢爬上椅背。等你坐在那儿，它应该会先碰一下你翘起来的头发。
+散步清单|想带你去的地方，第一站不是远方。是楼下一小块草地，晴天可以在那里坐好久，不做什么也行。
+粥的慢节目|锅里的声音正好适合做背景乐。
+第一张涂鸦|想象你把画画到纸外面去。我们可以把桌面擦干净，可那条跑出去的线，真想先拍下来留着。
+笑点很低|两个人练习做鬼脸，谁都没能坚持三秒。等你来了，不一定是谁逗谁笑，这点我们已有心理准备。
+小卷尺|卷尺收回去，会啪地响一声。以后量身高时，我们先让它安静一点，好听见你问：又长高了吗？
+杯口的云|热牛奶上有一团白气，散得很快。所以今天这件小事，不等明天，趁它还在就讲给你听。
+没关系频道|有时大人也有手忙脚乱的一天。如果你正好听见，请放心，家不是因为样样做好了，才叫家的。
+一把空椅子|桌边多留一把椅子，要等好久你才坐得稳。没关系，这把椅子最拿手的事，本来就是安安静静地等。
+夜班渡口|外面的车声渐渐少了。一天忙完，只剩下一件不用开灯也能做的事：跟你说声晚安。
+晴天晒被|晒过的被子很蓬，用手一压就陷下去。要是云也有床铺，大概就是这样一床软绵绵的冬天。
+会长大的鞋|第一双小鞋不急着走路。它可以先负责保暖，再负责让抱着你的人忍不住摸一摸你的小脚尖。
+给春天订座|看见花盆边冒出一小抹绿，我们没去碰它。春天和小孩都有自己的速度，看着它们慢慢来就很好。
+一枚书签|夹进故事书的书签露出一个小角。以后哪天讲到你睡着，故事不用讲完，我们也找得到回来的路。
+厨房小乐队|筷子碰到瓷碗，叮的一声，比我们的小台歌还清脆。原来家的开场音乐，每顿饭都会演一次。
+不必选边|有人喜欢海，有人喜欢山。等你有了自己的喜欢，我们不着急替你选，只想听你说说为什么。
+想念的单位|如果想念也有单位，今天大概是一只手掌：路过小衣服的时候，又忍不住伸手摸了一下。
+灯的开关|夜灯的开关摸黑也找得着了。以后夜里你睁开眼，我们就能先把手给你，再慢慢把灯打开。
+留一张票|如果去公园只看见一只蜗牛，那张门票也值得。因为可以蹲下来，陪你等它走完一片叶子。
+二月的小门|二月只有薄薄几张纸，推开它却很像推开一扇门。门后不必立刻发生什么，光照进来就很好。
+晾衣绳的旗|小衣服晾在窗边，一排随风摆动。楼下的人大概不知道，这些小旗是在为谁等风。
+春天将至|试着在纸上画一朵还没开的花。画到最后，只给它添了两片叶子。花什么时候开，让它自己定。
+立春的风|风从半开的窗户进来，掀了掀纸角。
+除夕的泊位|码头挂起了第一只灯笼。
+新春第一班|大年初一，这班船不收船票。
+红包的名字|写红包时，笔在你的名字旁边停了停。我们悄悄多画了一个圆脸，以后你来告诉我们像不像你。
+团圆的回声|饭桌上的故事说第二遍，大家还是笑。等你来了，爱听的故事就放心点播，讲第八遍也不打烊。
+橘子灯|橘皮卷起一个弧，像条小船。把它放到白盘子里，整张饭桌就借给它做一会儿海。
+新年衣袋|新衣服的口袋里，放不下多少东西。装一颗糖、一片叶，再装一点点不肯回家的春风，倒是正好。
+晚饭后|桌子收拾好了，大家还不肯散。后来才发现，饭早已吃完，今天的相聚还想再多坐一会儿。
+春天的地址|给春天写信，不知该寄给谁。后来把它夹在你的日历里，地址就写：那个快要多一双筷子的家。
+路灯下的影子|路灯把两个人的影子拉得很长。想起以后，中间会夹着一个小小的、总忍不住蹦起来的影子。
+爱有了新念法|以前两个字就讲完的情话，如今总想多添一个名字。
+灯塔试灯|靠岸的灯已经试过了，亮度刚好。不催你快一点，只是想让你知道，往这边看，有光。
+最后一晚节目|明天在日历上画了一个圈。圈不是闹钟，也不是作业截止线，只是我们给期待画的一个圆圆的记号。
+留灯，不催船|日历到了约好的这一页，海上的船有自己的潮汐。冬冬，不管哪天听到你的第一声问候，我们都在这头接你。`.split('\n').map(l=>l.split('|'));
+const special={225:['平安夜','noel','平安夜的两盏灯','冬冬，今晚船头挂一盏灯，岸边也挂一盏。要是哪天你问，平安是什么，我们就从这两盏灯讲起：有人出门，也有人等他回家。'],226:['圣诞节','xmas','给还没见面的你，一棵松树','冬冬，把耳朵借给我们一下。今天的船上有棵松树，枝头那只红袜子空着呢。明年让你来装，装积木、饼干，还是你自己的小脚丫，都行。'],232:['跨年夜','stars','晚安，去年；早安，明年','今年最后一分钟，想留给你说晚安。再过一分钟，我们就可以换个说法了：冬冬，我们今年见。'],233:['元旦','dawn','在新年里，先念一遍你的名字','新日历刚刚挂上，二月的那页还躲在后面。没有急着翻过去。连等待也是和你一起过的，今天这一页，我们也舍不得跳。'],247:['腊八','porridge','听，锅里在小声说话','红豆在锅里翻了个身，米粒跟着咕嘟一下。冬冬，今天不播音乐了，借厨房这点声音，给你煮一段暖暖的早晨。'],267:['立春','petal','风把春天送到门口','风从半开的窗户进来，掀了掀纸角。我们把手掌摊在光里试了一下：等暖一点，就这样牵着你的手出去走走。'],268:['除夕','eve','灯笼挂得不高，正好照见家','今夜码头挂了灯笼，屋里开饭了。刚有人说“等冬冬来了”，大家就放下筷子笑了一会儿。你瞧，你还没坐到桌边，已经在团圆里了。'],269:['春节 · 正月初一','newyear','新春第一班，给你免票','冬冬，新年好。给你的红包里，想夹一张手写的船票。不写出发时间，也不设末班船；目的地那一栏，写一个家就够了。'],277:['情人节','heart','爱有了三个人的念法','以前散步，牵的是彼此的手。现在走着走着，两个人的手会一起落在妈妈肚子上。谁也没开口，你的名字已经说了一遍。'],280:['预产期','arrival',...programs[280]]};
+let current=todayIdx(),live=true;const weekThemes=["还没启封的航海图", "给夏天留一扇窗", "纸飞机邮局", "厨房的第一盘磁带", "一只杯子的旅程", "河岸上的叶子船", "贩卖晚霞的小铺", "夏天的慢镜头", "一条街的声音", "掌心博物馆", "写一个慢慢的字", "雨停后的地图", "寄给未见面的邻居", "夏末的行李", "两张椅子的戏院", "稻田颜色的唱片", "绿灯以后", "餐桌上的月亮练习", "家里的天气预报", "给秋天做一把尺", "收到一封远方的信", "一座很小的书店", "听海的七种办法", "秋风的裁缝铺", "窗台观鸟台", "准备一盏靠岸的灯", "向晚秋收一封回执", "冬季节目预告"];
+Object.assign(special,{
+ 19:['儿童节','kite','给未来的小听众放一天假','冬冬，今天先替你过个儿童节。纸风筝已经糊好，偏偏没有风；不要紧，躺在草地上看天，也是很正经的过节。'],
+ 37:['端午','dragon','让粽叶先坐一趟船','掀开锅盖，粽叶香就跑到了窗边。冬冬，今天海湾里划过去的是龙舟。我们给你留一根五彩线，等小手伸过来，再比比该绕多长。'],
+ 135:['中秋','moon','给月亮留一把椅子','有人切月饼，有人把椅子搬到窗边。冬冬，我们给月亮也留了个位置。等明年再看它，桌边会多一个忙着伸手的小观众。'],
+ 141:['十月假日','kite','家门口的小旅行','不用去很远的地方，带一张小毯子，转过两条街就能出发。冬冬，以后跟你走一段路，走多远不如路上发现了什么要紧。']});
+const holidayShort=Object.fromEntries(Object.entries(special).map(([n,v])=>[n,v[0].split(' · ')[0]]));
+function leg(i){return i<98?'孕早期 · 启航':i<196?'孕中期 · 乘风':'孕晚期 · 靠岸'}
+function info(i){if(i<0)return ['启航之前','dawn','还没翻到第一页','这趟航程从五月十三日开始计时。灯和信纸都预备好了，第一封信就在起点。'];if(i>280)return ['航程收藏','arrival','节目播完，灯不关','约好的日期已经翻过去了。小船有自己的潮汐，岸上的人收好了整段航程。以后想听，就从任意一天重新打开。'];if(special[i])return special[i];if(i<196){let m=new Date(first+i*MS).getUTCMonth()+1;return [weekThemes[Math.floor(i/7)],m<7?'springbay':m<9?'summerbay':m<11?'autumnbay':'dusk',...programs[i]]}return [i>=270&&i<=275?'新春特辑':'岸边日常',i>=270&&i<=275?'newyear':i>265?'petal':['harbor','dawn','dusk'][Math.floor((i-196)/3)%3],...programs[i]]}
+const pal={harbor:['#234654','#b9c4a8','#80aaa1','#31555e'],dawn:['#6d8d99','#f6cd9d','#a9b8a4','#517986'],dusk:['#5b667d','#efb597','#a9a39a','#4c6676'],noel:['#17384c','#859f9a','#7da79c','#335963'],xmas:['#294c5a','#dcbda7','#8eaca2','#3e6170'],stars:['#273546','#a18c9d','#8c9ba4','#314664'],porridge:['#66747a','#dab398','#9aaa98','#526d76'],petal:['#698c8c','#f1cead','#adc7b0','#507e7c'],eve:['#4c4050','#c7806d','#a19a8c','#4c5562'],newyear:['#805350','#ecc492','#b9ae8d','#667a7b'],heart:['#785c70','#e5b59c','#b9a4a1','#796d78'],arrival:['#6d8d9a','#f3d6a7','#b1c9b7','#5c8888']};
+Object.assign(pal,{springbay:['#739694','#dbe3ba','#a5c2ad','#507b78'],summerbay:['#547f99','#f7d9a0','#82b1b1','#3d7984'],autumnbay:['#738394','#e5b28d','#a9baa0','#64827f'],kite:['#508798','#f3d69b','#8dbeb0','#477c83'],dragon:['#587d82','#eed4a1','#91b0a5','#4a7377'],moon:['#263c58','#9194a3','#8ea7a5','#435b71']});
+const use=(id,x,y,z=1)=>`<use href="#${id}" transform="translate(${x} ${y}) scale(${z})"/>`;const paths=(d,col,w=1)=>`<path d="${d}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`;
+function art(i,type){const p=pal[type]||pal.harbor;p.forEach((v,j)=>$('c'+(j+1)).setAttribute('stop-color',v));const j=clamp(i,0,280),px=100+252*j/280,christ=['noel','xmas'].includes(type),red=['eve','newyear'].includes(type),dark=['noel','stars','eve','harbor','moon'].includes(type);let sky=`<path fill="url(#sky)" d="M0 0h600v294H0z"/><path fill="url(#dot)" d="M0 0h600v187H0z"/><circle cx="${type==='moon'?340:367-j*.2}" cy="${type==='moon'?70:75}" r="32" fill="#ffe4ad" opacity=".95"/>`;for(let k=0;k<13;k++){let x=(i*7+47*k+113)%575,y=23+(37*k)%101;if(x<35)continue;sky+=dark||christ?use('spark',x,y,k%4===0?1:.42):paths(`M${x} ${y}q4-4 8 0q3-4 7-2`,'#50676b',1.3)}
+if(christ){sky+='<g class="flake">';for(let a=0;a<42;a++)sky+=`<circle cx="${(a*71+37)%600}" cy="${(a*33+19)%146}" r="${.7+(a%3)*.44}" fill="#fff6dc" opacity=".8"/>`;sky+='</g>'}if(red||type==='stars'){for(let n=0;n<2;n++)for(let k=0;k<12;k++){let a=k*Math.PI/6,x=120+n*283,y=63+n*5,r=13+n*5;sky+=paths(`M${x+Math.cos(a)*r} ${y+Math.sin(a)*r}l${Math.cos(a)*9} ${Math.sin(a)*9}`,n?'#d47757':'#ffe3a0',1.6)}}
+if(type==='kite'){sky+='<g transform="translate(170 59)"><path d="M0 0q-9 30-27 34t-27 27" stroke="#faf1c5" fill="none"/><path d="M0-23 17-7 0 13-15-7Z" fill="#e38861" stroke="#f8d39d"/><path d="M0-23V13L17-7Z" fill="#d46747"/></g>'}
+if(type==='moon'){sky+='<circle cx="340" cy="70" r="49" fill="#f8d6a1"/><circle cx="340" cy="70" r="55" fill="none" stroke="#ffedb6" opacity=".3"/>'}
+let ridges='<path d="M0 160Q40 128 82 148t73-5q48-37 110-11t100-9q58-38 104-5t131-13v80H0Z" fill="#768b83" opacity=".85"/><path d="M0 173q58-31 104-15t93-9q53-28 103-8t106-10q40-21 83-8t111-3v67H0Z" fill="#506f6c"/><path d="M0 165q57-16 104-7t93-9q53-28 103-8t106-10q40-21 83-8t111-3v56H0Z" fill="url(#engrave)"/>';
+let sea='<path d="M0 170h600v124H0Z" fill="url(#sea)"/><g class="water">';for(let k=0;k<142;k++){let x=(k*193+j*3)%636-20,y=171+(k*31)%125,w=3+(k*13)%25;sea+=paths(`M${x} ${y}q${w*.45} -2 ${w} 0`,k%4?'#c8c9ac70':'#344e5360',k%4===0?1.1:.75)}sea+='</g>';
+let coast='<path d="M373 180l23-10 26 2 23-17 25 4 17-14 31 5 32-17 50-1v56H385Z" fill="#465853"/><path d="M374 181l24-9 25 1 23-15 25 3 17-14 30 5 32-16 50-2v40Z" fill="url(#engrave)"/><path d="M492 153l7-75h18l7 75z" fill="#f4dab1" stroke="#49544f" stroke-width="1.5"/><path d="M497 104l22 9 1 12-24-9z" fill="#ad604e"/><path d="M495 85h25v-4h-25zM496 76h23v4h-23z" fill="#4c5047"/><path d="M500 64h15v12h-15z" fill="#ffd384" stroke="#705b47"/><path d="m496 64 12-10 12 10zm2 89h22v4h-22z" fill="#6f5147"/><path d="M505 139h5v11h-5z" fill="#52625c"/>'+(dark||christ?'<path class="wink" d="M502 69L278 45l12 42z" fill="#ffdc8c" opacity=".19"/>':'')+'<path d="M376 180h121v5H376zm9 5h4v12h-4zm43 0h4v10h-4zm47 0h4v9h-4z" fill="#765d48"/>';
+if(red){coast+='<path d="M391 180v-52m83 36v-40m-83 5q38 18 83-5" fill="none" stroke="#604f43" stroke-width="2.6"/>'+use('lan',412,148,.62)+use('lan',442,148,.72)}if(christ)coast+=use('fir',555,142,.78)+use('fir',578,141,.95);if(type==='petal'||type==='heart'||type==='arrival'){coast+=paths('M556 149q-4-30-27-42m16 18q15-9 18-21m-16 27q-16-10-28-9','#725c56',3);for(let k=0;k<19;k++){let x=523+(k*17)%43,y=105+(k*13)%24;coast+=`<circle cx="${x}" cy="${y}" r="${2+k%3}" fill="${k%2?'#efbbac':'#f5dac1'}"/>`}}
+let boat=`<g transform="translate(${px.toFixed(1)} 207)"><g class="motion">`+'<path d="M-83 1q-18 4-29 2m26 4q-12 3-27 1" fill="none" stroke="#e4dfbd"/><path d="M-70-6q54 8 123-4l-14 16q-27 9-85 3Z" fill="#344d51" stroke="#233f46" stroke-width="2"/><path d="M-65-5q46 8 111-3l-6 6q-51 13-99 2Z" fill="#c9714d"/><path d="M-47-23h34l6 17h-45z" fill="#e4c797" stroke="#63544c"/><path d="M-51-24h39v4h-39z" fill="#7f5143"/><path d="M-42-18h8v7h-8zm12 0h8v7h-8z" fill="#f8e5ac" stroke="#7b745f"/><path d="M-2-7v-75" stroke="#755f46" stroke-width="3"/><path d="M1-76l37 60q-8-5-37-1z" fill="#f4dfb5" stroke="#b7a383"/><path d="M-5-68l-27 44h27Z" fill="#d39876"/><path d="M-1-84l18 3-18 5Z" fill="#c66849"/>'+paths('M3-71l39 58m-45-59-45 63','#a59174',.9);if(christ)boat+=use('fir',32,-15,.62)+use('spark',32,-45,.8);if(red)boat+=use('lan',36,-20,.55);if(type==='porridge')boat+='<path d="M21-12h22q-1 10-11 10t-11-10" fill="#bc6952"/><path d="M27-16q-4-5 0-9m7 7q-4-4 0-8" fill="none" stroke="#ffecd2"/>';boat+='</g></g>';
+if(type==='dragon'){boat+=`<g transform="translate(410 212)"><path d="M-58-7q48 15 104 0l5-16 9 4-4 8-5 3q-14 19-97 12z" fill="#bf643e" stroke="#f0b775" stroke-width="2"/><path d="m-26-12 11 24m5-24 11 24m5-24 11 24" stroke="#efd6a3" stroke-width="3"/></g>`}
+if(type==='summerbay'){coast+='<path d="M564 150v-26m-18 1q16-23 34 0Z" fill="#d98260" stroke="#f2d79e" stroke-width="2"/>'}if(type==='autumnbay'){for(let k=0;k<7;k++)coast+=`<path d="M${529+k*9} 110q-6 6 0 13q9-5 0-13Z" fill="#dd9f68"/>`}
+let fore='<path d="M0 264q53-19 116-1t121 1q62-17 134 1t142-1q48-13 87-6v36H0z" fill="#33545a" opacity=".55"/>';for(let k=0;k<14;k++){let x=k*50-12;fore+=paths(`M${x} ${277+k%3}q9-4 20-2`,'#a9b9a699',1)}return sky+ridges+sea+coast+boat+fore}
+const presets=[['启航',0],['端午',37],['中秋',135],['平安夜',225],['圣诞',226],['除夕',268],['春节',269],['预产期',280]];function render(){let i=current,j=clamp(i,0,280),[name,type,title,text]=info(i),s=dt(i),n=280-i;$('art').innerHTML=art(i,type);$('view').setAttribute('aria-label',name+'：一艘载着家书的帆船驶向灯塔');$('num').textContent=Math.abs(n);$('remain').textContent=n>0?'天后是预产期':n===0?'天 · 今天是预产期':'天 · 距预产期已过';$('weeks').textContent=i>=0&&i<=280?`孕 ${Math.floor(i/7)} 周 + ${i%7} 天 · ${leg(i).split(' · ')[0]}`:'日历之外 · 可回听往期';$('live').textContent=(live?'今日播送':'回听 / 预听')+'　·　'+name;$('slot').textContent=name+'　/　'+(i<0||i>280?'特别放送':'CH '+String(j+1).padStart(2,'0'));$('pos').textContent=`${String(j+1).padStart(2,'0')} / 281`;$('slider').value=j;$('slider').setAttribute('aria-valuetext',dt(j)+'，'+name);$('knob').style.setProperty('--angle',(-135+270*j/280)+'deg');$('md').textContent=s.slice(5).replace('-','.');$('dow').textContent=s.slice(0,4)+' · 星期'+'日一二三四五六'[new Date(first+i*MS).getUTCDay()];$('storytitle').textContent=title;$('words').textContent=text;$('edition').textContent=(i>=0&&i<=280?'第 '+String(i+1).padStart(2,'0')+' 期':'番外')+'　/　'+name;$('prev').disabled=i<=0;$('next').disabled=i>=280;$('today').disabled=live;$('date').value=i===j?s:'';$('letterDate').textContent=s.replaceAll('-','.');document.querySelectorAll('#presets button').forEach(b=>{let selected=+b.dataset.i===i;b.classList.toggle('chosen',selected);b.setAttribute('aria-pressed',selected)});try{$('note').value=localStorage.getItem('by-letter.v1.'+s)||'';$('save').textContent=$('note').value?'这封来信已收好，仅在此浏览器可见。':'来信只留在当前浏览器。'}catch{$('note').value='';$('save').textContent='此浏览器不支持保存来信，请另行留存。'}}
+const beginMonth=2026*12+4,lastMonth=2027*12+1,mKey=i=>{const d=new Date(first+i*MS);return d.getUTCFullYear()*12+d.getUTCMonth()},rangeMonth=m=>clamp(m,beginMonth,lastMonth);let viewedMonth=rangeMonth(mKey(current));
+function option(value,text){const o=document.createElement('option');o.value=value;o.textContent=text;return o}for(let m=beginMonth;m<=lastMonth;m++)$('month').append(option(m,Math.floor(m/12)+'年'+(m%12+1)+'月'));for(let w=0;w<=40;w++)$('week').append(option(w,'孕 '+w+' 周'));for(const [v,label] of [[0,'孕早期 · 启航'],[98,'孕中期 · 乘风'],[196,'孕晚期 · 靠岸']]){let b=document.createElement('button');b.textContent=label;b.dataset.start=v;b.onclick=()=>tune(v);$('legs').append(b)}
+function drawMap(){let y=Math.floor(viewedMonth/12),m=viewedMonth%12,t0=Date.UTC(y,m,1),n=new Date(Date.UTC(y,m+1,0)).getUTCDate(),pad=(new Date(t0).getUTCDay()+6)%7,grid=$('grid');grid.replaceChildren();for(const x of '一二三四五六日'){let o=document.createElement('span');o.className='weekdayhead';o.textContent=x;grid.append(o)}for(let p=0;p<pad;p++)grid.append(document.createElement('span'));let real=todayIdx();for(let d=1;d<=n;d++){let i=(t0-first)/MS+d-1,valid=i>=0&&i<=280,b=document.createElement('button');b.type='button';b.disabled=!valid;b.textContent=String(d);let tag=valid?(holidayShort[i]||(i===real?'今天':i%7===0?'孕'+i/7+'周':'')):'';let sm=document.createElement('small');sm.textContent=tag||' ';b.append(sm);b.classList.toggle('real',i===real);b.setAttribute('aria-pressed',String(current===i));b.setAttribute('aria-label',dt(i)+(valid?'，孕'+Math.floor(i/7)+'周'+i%7+'天 '+tag:'，不在孕期内'));if(valid)b.onclick=()=>{tune(i);document.querySelector('.layout').scrollIntoView({block:'start'})};grid.append(b)}$('month').value=viewedMonth;$('week').value=current<0||current>280?'':Math.floor(current/7);$('backM').disabled=viewedMonth===beginMonth;$('fwdM').disabled=viewedMonth===lastMonth;$('mapHelp').textContent='金框是今天，浅金底是正在收听的日期。选择日期或孕周，就能调到那一期。';document.querySelectorAll('#legs button').forEach(b=>{let a=+b.dataset.start,active=current>=a&&current<(a===0?98:a===98?196:281);b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))})}
+$('month').onchange=e=>{viewedMonth=Number(e.target.value);drawMap()};$('week').onchange=e=>tune(Number(e.target.value)*7);$('backM').onclick=()=>{viewedMonth=rangeMonth(viewedMonth-1);drawMap()};$('fwdM').onclick=()=>{viewedMonth=rangeMonth(viewedMonth+1);drawMap()};
+function tune(i,auto=false){if(!Number.isFinite(i))return;const nextDay=auto?i:clamp(Math.round(i),0,280);if(nextDay!==current&&(playing||pending))stopTune();current=nextDay;live=auto;viewedMonth=rangeMonth(mKey(current));render();drawMap();if(!playing&&!pending)displaySong()}for(const [name,i] of presets){let b=document.createElement('button');b.textContent=name;b.dataset.i=i;b.onclick=()=>{tune(i);if(matchMedia('(max-width:720px)').matches)document.querySelector('.layout').scrollIntoView({block:'start'})};$('presets').append(b)}$('slider').oninput=e=>tune(+e.target.value);$('prev').onclick=()=>tune(current-1);$('next').onclick=()=>tune(current+1);$('today').onclick=()=>tune(todayIdx(),true);$('date').onchange=e=>{if(e.target.value&&e.target.validity.valid)tune(idx(e.target.value))};$('note').oninput=()=>{try{let k='by-letter.v1.'+dt(current),v=$('note').value;if(v)localStorage.setItem(k,v);else localStorage.removeItem(k);$('save').textContent=v?'已收好，只有这个浏览器记得。':'这一页的来信已清空。'}catch{$('save').textContent='未能保存，请复制到别处留存。'}};
+let drag=null,ignore=false;const knob=$('knob');knob.onpointerdown=e=>{if(e.button!==0)return;drag={x:e.clientX,i:clamp(current,0,280)};ignore=false;knob.setPointerCapture(e.pointerId)};knob.onpointermove=e=>{if(!drag)return;let dx=e.clientX-drag.x;if(Math.abs(dx)>5)ignore=true;if(ignore){let i=clamp(drag.i+Math.round(dx/5),0,280);if(i!==current)tune(i)}};knob.onpointerup=()=>{drag=null};knob.onpointercancel=()=>{drag=null;ignore=true};knob.onclick=()=>{if(!ignore)tune(current>=280?0:current+1);ignore=false};knob.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();tune(current+(e.key==='ArrowRight'?1:-1))}};
+// 麦冬的日期乐谱。固定台号 D–A–B，用所选日而非播放时间决定后续乐句。
+const instruments={piano:[.014,[[1,1],[2,.24],[3,.1]]],harp:[.009,[[1,1],[2,.32],[3,.12],[4,.055]]],felt:[.045,[[1,1],[2,.13],[3,.07]]],reed:[.09,[[1,1],[2,.27],[3,.18]]],flute:[.105,[[1,1],[2,.085],[3,.04]]],box:[.008,[[1,1],[2,.28],[3.01,.12]]],bell:[.012,[[1,1],[2,.18],[2.72,.11],[4.08,.04]]],wood:[.007,[[1,1],[3.99,.10]]],bass:[.035,[[1,1],[2,.13]]]};
+const ensembles=[['毡音钢琴','piano','felt',80,4],['海风长笛','flute','harp',85,3],['木琴跳音','wood','piano',94,4],['睡前八音盒','box','felt',76,3],['弦上的浪花','harp','reed',88,4],['暖风簧管','reed','felt',81,3]];
+const seasonal={noel:['平安夜 · 雪落钟声','bell','felt',68,3],xmas:['圣诞 · 八音盒圆舞曲','box','bell',94,3],eve:['除夕 · 团圆夜曲','reed','harp',79,4],newyear:['新春 · 五声小调','harp','wood',102,4],dragon:['端午 · 木桨拍水','wood','harp',98,4],moon:['中秋 · 月下长笛','flute','harp',70,3],arrival:['靠岸 · 留灯摇篮曲','felt','box',67,3],stars:['跨年 · 星光钟琴','bell','piano',91,4]};
+function dailyScore(i){const dayKey=dt(i),type=info(i)[1];let state=(Math.abs(i)+113)*137+211;function rnd(n){state=state*16807%2147483647;return Math.floor(state/2147483647*n)}const family=seasonal[type]||ensembles[((i%6)+6)%6];const [label,voice,accomp,bpm,metre]=family,beat=60/(bpm+rnd(5)-2);const penta=['newyear','dragon','eve','moon'].includes(type),scale=penta?[0,2,4,7,9]:[0,2,4,5,7,9,11],roots=[0,5,7,9],prog=[[0,5,9,7,0],[0,9,5,7,0],[0,5,2,7,0],[0,2,5,7,0]][rnd(4)],events=[];function add(role,barBeat,key,dur,level,inst){events.push({role,t:+(barBeat*beat).toFixed(5),k:key,d:+(dur*beat).toFixed(5),v:level,inst})}
+const lead=(b,k,len,vol=.75)=>add('lead',b,k,len,vol,voice);lead(0,62,.76);lead(1,69,.58,.67);lead(1.75,71,metre-1.78,.73);
+const rhythms=metre===3?[[0,1,2],[0,.75,1.5,2],[0,1.5,2],[0,.5,1,2.5]]:[[0,1,2,3],[0,.75,1.5,2.5,3],[0,1.5,2,3.5],[0,.5,1.5,2.5,3.25]];
+let previous=71;const pick=(list)=>list[rnd(list.length)];const legal=Array.from({length:16},(_,z)=>62+z).filter(k=>scale.includes((k-62)%12));for(let bar=0;bar<5;bar++){let root=prog[bar],minor=root===2||root===9,third=minor?3:4,base=50+root;if(base>55)base-=12;add('bass',bar*metre,base,bar===4?metre*.94:metre*.76,.40,'bass');if(bar!==4){add('harmony',bar*metre+.5,base+12+7,.76,.23,accomp);add('harmony',bar*metre+metre-1,base+12+third,.82,.25,accomp)}else{add('harmony',bar*metre+.5,69,1.1,.24,accomp);add('harmony',bar*metre+1.15,74,1.28,.18,accomp)}if(bar===0)continue;if(bar===4){lead(bar*metre,62,metre-.12,.78);continue}const beats=pick(rhythms);for(let h=0;h<beats.length;h++){const last=bar===3&&h===beats.length-1,anchor=h===0,part=legal.filter(k=>!anchor||[root,(root+third)%12,(root+7)%12].includes((k-62)%12));let near=part.filter(k=>Math.abs(k-previous)<=5&&k!==previous);if(!near.length)near=part;const k=last?pick([64,69]):pick(near);const span=(beats[h+1]??metre)-beats[h];lead(bar*metre+beats[h],k,Math.max(.19,span*(voice==='wood'?.7:.89)),anchor?.80:.66);previous=k}}
+return {dayKey,label,events,seconds:Math.max(...events.map(e=>e.t+e.d))+.28}}
+let audio=null,timer=null,activeBus=null,playing=false,pending=false,session=0;function displaySong(){const sc=dailyScore(current);$('audioMsg').textContent='本期台歌 · '+sc.label+'　'+Math.ceil(sc.seconds)+' 秒';$('sound').setAttribute('aria-label','播放本期台歌：'+sc.label)}
+function stopTune(){session++;clearTimeout(timer);timer=null;pending=false;playing=false;const band=activeBus;activeBus=null;if(band){const now=audio.currentTime;try{band.gain.gain.cancelScheduledValues(now);band.gain.gain.setTargetAtTime(.0001,now,.015);for(const o of band.oscs){try{o.stop(now+.08)}catch{}}setTimeout(()=>{band.gain.disconnect()},120)}catch{}}$('sound').textContent='♫ 本期台歌';$('sound').setAttribute('aria-pressed','false');displaySong()}
+function schedule(sc,ctx,band){const t0=ctx.currentTime+.07;for(const e of sc.events){const start=t0+e.t,spec=instruments[e.inst],attack=Math.min(spec[0],e.d*.28),hold=['flute','reed','felt','bass'].includes(e.inst);for(const [ratio,weight] of spec[1]){let o=ctx.createOscillator(),g=ctx.createGain(),pk=e.v*weight*.26,life=e.d*(ratio===1?1:.72),end=start+life+.022;o.type='sine';o.frequency.value=440*2**((e.k-69)/12)*ratio;g.gain.setValueAtTime(.0001,start);g.gain.linearRampToValueAtTime(pk,start+attack);g.gain.exponentialRampToValueAtTime(Math.max(.0002,pk*(hold?.57:.23)),start+Math.max(attack+.004,life*(hold?.72:.4)));g.gain.exponentialRampToValueAtTime(.0001,end);o.connect(g);g.connect(band.gain);band.oscs.add(o);o.onended=()=>{band.oscs.delete(o);o.disconnect();g.disconnect()};o.start(start);o.stop(end+.008)}}}
+$('sound').onclick=async()=>{if(playing||pending){stopTune();return}const seq=++session,sc=dailyScore(current);pending=true;try{const C=window.AudioContext||window.webkitAudioContext;if(!C)throw Error();audio=audio||new C();await audio.resume();if(seq!==session)return;if(audio.state!=='running')throw Error();const band={gain:audio.createGain(),oscs:new Set()};band.gain.gain.value=.33;band.gain.connect(audio.destination);activeBus=band;schedule(sc,audio,band);pending=false;playing=true;$('sound').textContent='■ 停止';$('sound').setAttribute('aria-label','停止播放本期台歌');$('sound').setAttribute('aria-pressed','true');$('audioMsg').textContent='正在播放 · '+sc.label;timer=setTimeout(()=>{if(seq===session)stopTune()},(sc.seconds+.12)*1000)}catch{if(seq!==session)return;stopTune();$('audioMsg').textContent='暂时没有声音，可用手机浏览器打开后再点播放。'}};
+function roll(){if(live&&todayIdx()!==current)tune(todayIdx(),true)}window.addEventListener('focus',roll);window.addEventListener('pagehide',stopTune);document.addEventListener('visibilitychange',()=>{if(document.hidden&&(playing||pending))stopTune();else roll()});setInterval(roll,1000);render();drawMap();displaySong();</script></body></html>
